@@ -1,0 +1,360 @@
+[
+  {
+    "arxiv_id": "2605.29701v1",
+    "submitted": "2026-05-28",
+    "checks": {
+      "id_parse": "pass",
+      "metadata": "pass",
+      "sections": "pass",
+      "section_sanity": "pass",
+      "math_renderers": "pass",
+      "lookup_introduction": "pass",
+      "lookup_discussion": "none_expected",
+      "lookup_conclusion": "pass",
+      "source": "pass",
+      "serialization": "pass"
+    },
+    "notes": [],
+    "failures": [],
+    "section_backend": "native_html",
+    "section_partial": false
+  },
+  {
+    "arxiv_id": "2605.30193v1",
+    "submitted": "2026-05-28",
+    "checks": {
+      "id_parse": "pass",
+      "metadata": "pass",
+      "sections": "pass",
+      "section_sanity": "pass",
+      "math_renderers": "pass",
+      "lookup_introduction": "pass",
+      "lookup_discussion": "none_expected",
+      "lookup_conclusion": "pass",
+      "source": "pass",
+      "serialization": "pass"
+    },
+    "notes": [],
+    "failures": [],
+    "section_backend": "native_html",
+    "section_partial": false
+  },
+  {
+    "arxiv_id": "2605.29831v1",
+    "submitted": "2026-05-28",
+    "checks": {
+      "id_parse": "pass",
+      "metadata": "pass",
+      "sections": "pass",
+      "section_sanity": "pass",
+      "math_renderers": "pass",
+      "lookup_introduction": "pass",
+      "lookup_discussion": "none_expected",
+      "lookup_conclusion": "pass",
+      "source": "pass",
+      "serialization": "pass"
+    },
+    "notes": [],
+    "failures": [],
+    "section_backend": "native_html",
+    "section_partial": false
+  },
+  {
+    "arxiv_id": "2605.30216v1",
+    "submitted": "2026-05-28",
+    "checks": {
+      "id_parse": "pass",
+      "metadata": "pass",
+      "sections": "pass",
+      "section_sanity": "pass",
+      "math_renderers": "pass",
+      "lookup_introduction": "pass",
+      "lookup_discussion": "pass",
+      "lookup_conclusion": "pass",
+      "source": "pass",
+      "serialization": "pass"
+    },
+    "notes": [],
+    "failures": [],
+    "section_backend": "native_html",
+    "section_partial": false
+  },
+  {
+    "arxiv_id": "2605.29990v1",
+    "submitted": "2026-05-28",
+    "checks": {
+      "id_parse": "pass",
+      "metadata": "pass",
+      "sections": "pass",
+      "section_sanity": "pass",
+      "math_renderers": "pass",
+      "lookup_introduction": "pass",
+      "lookup_discussion": "none_expected",
+      "lookup_conclusion": "pass",
+      "source": "pass",
+      "serialization": "pass"
+    },
+    "notes": [],
+    "failures": [],
+    "section_backend": "latex",
+    "section_partial": false
+  },
+  {
+    "arxiv_id": "2201.01189v1",
+    "submitted": "2021-12-31",
+    "checks": {
+      "id_parse": "pass",
+      "metadata": "pass",
+      "sections": "pass",
+      "section_sanity": "pass",
+      "math_renderers": "pass",
+      "lookup_introduction": "pass",
+      "lookup_discussion": "none_expected",
+      "lookup_conclusion": "pass",
+      "source": "pass",
+      "serialization": "pass"
+    },
+    "notes": [],
+    "failures": [],
+    "section_backend": "ar5iv",
+    "section_partial": false
+  },
+  {
+    "arxiv_id": "2201.00018v1",
+    "submitted": "2021-12-31",
+    "checks": {
+      "id_parse": "pass",
+      "metadata": "pass",
+      "sections": "pass",
+      "section_sanity": "pass",
+      "math_renderers": "pass",
+      "lookup_introduction": "pass",
+      "lookup_discussion": "none_expected",
+      "lookup_conclusion": "pass",
+      "source": "pass",
+      "serialization": "pass"
+    },
+    "notes": [],
+    "failures": [],
+    "section_backend": "latex",
+    "section_partial": false
+  },
+  {
+    "arxiv_id": "2201.00030v2",
+    "submitted": "2021-12-31",
+    "checks": {
+      "id_parse": "pass",
+      "metadata": "pass",
+      "sections": "pass",
+      "section_sanity": "pass",
+      "math_renderers": "pass",
+      "lookup_introduction": "pass",
+      "lookup_discussion": "none_expected",
+      "lookup_conclusion": "pass",
+      "source": "pass",
+      "serialization": "pass"
+    },
+    "notes": [],
+    "failures": [],
+    "section_backend": "ar5iv",
+    "section_partial": true
+  },
+  {
+    "arxiv_id": "2112.15590v1",
+    "submitted": "2021-12-31",
+    "checks": {
+      "id_parse": "pass",
+      "metadata": "pass",
+      "sections": "pass",
+      "section_sanity": "pass",
+      "math_renderers": "pass",
+      "lookup_introduction": "pass",
+      "lookup_discussion": "none_expected",
+      "lookup_conclusion": "pass",
+      "source": "pass",
+      "serialization": "pass"
+    },
+    "notes": [],
+    "failures": [],
+    "section_backend": "ar5iv",
+    "section_partial": false
+  },
+  {
+    "arxiv_id": "2112.15592v5",
+    "submitted": "2021-12-31",
+    "checks": {
+      "id_parse": "pass",
+      "metadata": "pass",
+      "sections": "pass",
+      "section_sanity": "pass",
+      "math_renderers": "pass",
+      "lookup_introduction": "pass",
+      "lookup_discussion": "none_expected",
+      "lookup_conclusion": "pass",
+      "source": "pass",
+      "serialization": "pass"
+    },
+    "notes": [],
+    "failures": [],
+    "section_backend": "native_html",
+    "section_partial": false
+  },
+  {
+    "arxiv_id": "gr-qc/0701003v3",
+    "submitted": "2006-12-30",
+    "checks": {
+      "id_parse": "pass",
+      "metadata": "pass",
+      "sections": "pass",
+      "section_sanity": "pass",
+      "math_renderers": "pass",
+      "lookup_introduction": "pass",
+      "lookup_discussion": "pass",
+      "lookup_conclusion": "none_expected",
+      "source": "pass",
+      "serialization": "pass"
+    },
+    "notes": [],
+    "failures": [],
+    "section_backend": "ar5iv",
+    "section_partial": true
+  },
+  {
+    "arxiv_id": "hep-th/0701009v2",
+    "submitted": "2006-12-31",
+    "checks": {
+      "id_parse": "pass",
+      "metadata": "pass",
+      "sections": "pass",
+      "section_sanity": "pass",
+      "math_renderers": "pass",
+      "lookup_introduction": "pass",
+      "lookup_discussion": "none_expected",
+      "lookup_conclusion": "none_expected",
+      "source": "pass",
+      "serialization": "pass"
+    },
+    "notes": [],
+    "failures": [],
+    "section_backend": "ar5iv",
+    "section_partial": true
+  },
+  {
+    "arxiv_id": "hep-th/0612296v2",
+    "submitted": "2006-12-29",
+    "checks": {
+      "id_parse": "pass",
+      "metadata": "pass",
+      "sections": "pass",
+      "section_sanity": "pass",
+      "math_renderers": "pass",
+      "lookup_introduction": "pass",
+      "lookup_discussion": "none_expected",
+      "lookup_conclusion": "none_expected",
+      "source": "pass",
+      "serialization": "pass"
+    },
+    "notes": [],
+    "failures": [],
+    "section_backend": "ar5iv",
+    "section_partial": true
+  },
+  {
+    "arxiv_id": "hep-th/0701008v2",
+    "submitted": "2006-12-31",
+    "checks": {
+      "id_parse": "pass",
+      "metadata": "pass",
+      "sections": "pass",
+      "section_sanity": "pass",
+      "math_renderers": "pass",
+      "lookup_introduction": "pass",
+      "lookup_discussion": "pass",
+      "lookup_conclusion": "pass",
+      "source": "pass",
+      "serialization": "pass"
+    },
+    "notes": [],
+    "failures": [],
+    "section_backend": "ar5iv",
+    "section_partial": true
+  },
+  {
+    "arxiv_id": "hep-th/0612307v2",
+    "submitted": "2006-12-29",
+    "checks": {
+      "id_parse": "pass",
+      "metadata": "pass",
+      "sections": "pass",
+      "section_sanity": "pass",
+      "math_renderers": "pass",
+      "lookup_introduction": "pass",
+      "lookup_discussion": "none_expected",
+      "lookup_conclusion": "none_expected",
+      "source": "pass",
+      "serialization": "pass"
+    },
+    "notes": [],
+    "failures": [],
+    "section_backend": "ar5iv",
+    "section_partial": true
+  },
+  {
+    "arxiv_id": "hep-th/9711200",
+    "submitted": "1997-11-27",
+    "checks": {
+      "id_parse": "pass",
+      "sections": "expected_unavailable",
+      "section_sanity": "none_expected",
+      "metadata": "pass",
+      "math_renderers": "pass",
+      "lookup_introduction": "none_expected",
+      "lookup_discussion": "none_expected",
+      "lookup_conclusion": "none_expected",
+      "source": "expected_unavailable",
+      "serialization": "pass"
+    },
+    "notes": [],
+    "failures": []
+  },
+  {
+    "arxiv_id": "1701.00037",
+    "submitted": "2017-01-01",
+    "checks": {
+      "id_parse": "pass",
+      "metadata": "pass",
+      "sections": "pass",
+      "section_sanity": "pass",
+      "math_renderers": "pass",
+      "lookup_introduction": "pass",
+      "lookup_discussion": "none_expected",
+      "lookup_conclusion": "none_expected",
+      "source": "pass",
+      "serialization": "pass"
+    },
+    "notes": [],
+    "failures": [],
+    "section_backend": "latex",
+    "section_partial": false
+  },
+  {
+    "arxiv_id": "1701.00009",
+    "submitted": "2017-01-01",
+    "checks": {
+      "id_parse": "pass",
+      "metadata": "pass",
+      "sections": "pass",
+      "section_sanity": "pass",
+      "math_renderers": "pass",
+      "lookup_introduction": "pass",
+      "lookup_discussion": "none_expected",
+      "lookup_conclusion": "pass",
+      "source": "pass",
+      "serialization": "pass"
+    },
+    "notes": [],
+    "failures": [],
+    "section_backend": "latex",
+    "section_partial": false
+  }
+]

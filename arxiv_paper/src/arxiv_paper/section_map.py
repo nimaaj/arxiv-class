@@ -1,0 +1,70 @@
+from __future__ import annotations
+
+CANONICAL_SECTIONS: dict[str, list[str]] = {
+    "introduction": [
+        "introduction",
+        "intro",
+        "motivation",
+        "introduction and motivation",
+        "overview",
+        "background and introduction",
+    ],
+    "related_work": [
+        "related work",
+        "related works",
+        "background",
+        "prior work",
+        "literature review",
+        "state of the art",
+    ],
+    "methods": [
+        "methods",
+        "methodology",
+        "setup",
+        "model",
+        "approach",
+        "framework",
+        "formalism",
+        "theoretical framework",
+        "the model",
+    ],
+    "results": [
+        "results",
+        "experiments",
+        "numerical results",
+        "experimental results",
+        "analysis",
+        "findings",
+    ],
+    "discussion": [
+        "discussion",
+        "discussion and conclusions",
+        "discussion and outlook",
+        "discussion and future work",
+    ],
+    "conclusion": [
+        "conclusion",
+        "conclusions",
+        "summary",
+        "concluding remarks",
+        "summary and conclusions",
+        "conclusions and outlook",
+        "outlook",
+        "closing remarks",
+    ],
+    "appendix": [
+        "appendix",
+        "appendices",
+        "supplementary material",
+        "supplemental material",
+    ],
+    "acknowledgements": [
+        "acknowledgements",
+        "acknowledgments",
+        "acknowledgement",
+    ],
+    "references": [
+        "references",
+        "bibliography",
+    ],
+}

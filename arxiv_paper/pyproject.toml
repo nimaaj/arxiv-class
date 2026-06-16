@@ -1,0 +1,56 @@
+[project]
+name = "arxiv-paper"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "nimaajhep", email = "nima.afkhami-jeddi@mcgill.ca" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "arxiv>=4.0.0",
+    "httpx>=0.28.1",
+    "lxml>=6.1.1",
+    "pandas>=3.0.3",
+    "platformdirs>=4.10.0",
+    "pydantic>=2.13.4",
+    "pylatexenc>=2.10",
+    "rapidfuzz>=3.14.5",
+    "selectolax>=0.4.10",
+    "texsoup>=0.3.3",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.2,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.1.0",
+    "pandas>=3.0.3",
+    "plotly>=6.7.0",
+    "pytest>=9.0.3",
+    "pytest-asyncio>=1.4.0",
+    "pytest-vcr>=1.0.2",
+    "respx>=0.23.1",
+    "ruff>=0.15.15",
+    "streamlit>=1.58.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["live: mark test as requiring live network access (excluded from default run)"]
+addopts = "-m 'not live'"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP"]
+
+[tool.mypy]
+python_version = "3.12"
+warn_return_any = true
+disallow_untyped_defs = true
+strict = true
